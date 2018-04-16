@@ -6,12 +6,12 @@ Coming soon
 
 MirageProject aims to being the power of the modern cloud providers to a cohesive collection of 
 
-* [Installation Guide](#)
-* [Writing with MriageProject](#)
+* See the [Installation Guide](#)
+* See [Writing with MriageProject](#)
 * See the [Mirage Project Difference](#)
 * See [Installing a Theme](#)
 * See [Installing a Bolt](#)
-* See [Making a Change to Your Theme](#)
+* See [Customizing Your Themes](#)
 
 ## Bolts:
 
