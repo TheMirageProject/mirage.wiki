@@ -6,29 +6,12 @@ Coming soon
 
 MirageProject aims to being the power of the modern cloud providers to a cohesive collection of 
 
-### Installation
-
-[Installation Guide](#)
-
-### Using Mirage Project
-
-[Writing with MriageProject](#)
-
-### Publishing
-
-See the [Mirage Project Difference](#)
-
-### Install A Theme
-
-See [Installing a Theme](#)
-
-### Install A Bolt
-
-See [Installing a Bolt](#)
-
-### Customize Your Theme
-
-See [Making a Change to Your Theme](#)
+* [Installation Guide](#)
+* [Writing with MriageProject](#)
+* See the [Mirage Project Difference](#)
+* See [Installing a Theme](#)
+* See [Installing a Bolt](#)
+* See [Making a Change to Your Theme](#)
 
 ## Bolts:
 
@@ -42,7 +25,7 @@ Bolts are at the core of what `mirageproject` is. Mirage creates a cohesive cont
 
 See the [Bolt Store](#)
 
-### Develop Your Own Bolt
+### Developing Bolts
 
 See the [Bolt Developer Docs](#)
 
