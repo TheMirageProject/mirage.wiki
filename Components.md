@@ -2,6 +2,14 @@
 
 Mirage brings power to the people by making serverless lambda functions available to string together by non-developers.
 
+# Build Process
+
+1. Watch for content changes
+2. Engage lambda to bundle assets 
+3. Lambda Processes Changes 
+4. Lambda Streams Changes out to the origin that services the CDN
+5. Issue Invalidations if needed to CDN
+
 # Data Layer
 
 The Data layer is the collection of resources available from the cloud provider.
