@@ -21,7 +21,7 @@ The Data layer is the collection of resources available from the cloud provider.
 - The permissions are enforced/codified via Roles and Permission Grants via the Cloud Provider
 - Best Practice is to listen/subscribe to published messages - and to additional publish its own state progress via new messages - enabling downstream coordination.
 
-# HTTP API
+# HTTP(S) API
 
 - Mirage exposes data in public and protected portions of the HTTP API
 - Mirage exposes both REST-ful and GraphQL endpoints.
